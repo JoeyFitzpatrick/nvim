@@ -11,6 +11,9 @@ M.snippets = {
 		mod = "local M = {}\n\n$0\n\nreturn M",
 		req = 'require("$0")',
 	},
+	ocaml = {
+		modt = "module type ${1:module_name} = sig\n\t$0\nend",
+	},
 	htmldjango = {
 		b = "{% block $1 %}\n\t$2\n{% endblock %}",
 	},
