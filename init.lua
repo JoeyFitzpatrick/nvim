@@ -28,6 +28,7 @@ require("global.remap")
 require("global.autocmd")
 require("global.lsp-config")
 require("global.snippets")
+require("global.autoinsert")
 require("global.tabs").setup()
 
 vim.cmd("packadd nohlsearch")
