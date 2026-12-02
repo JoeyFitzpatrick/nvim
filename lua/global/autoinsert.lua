@@ -1,5 +1,5 @@
 local FILETYPE_INSERTIONS = {
-	["<enter>"] = { ocaml = { sig = "end", struct = "end" }, lua = { sig = "end" } },
+	["<enter>"] = { ocaml = { sig = "end", struct = "end", ["(*"] = "*)" }, lua = { sig = "end" } },
 }
 
 local PAIR_INSERTIONS = {
