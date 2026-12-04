@@ -59,8 +59,6 @@ for _, key in ipairs({ "h", "j", "k", "l" }) do
 	end, { noremap = true })
 end
 
-set("n", "<leader>rl", "<cmd>w | so<CR>", { desc = "Reload and source buffer" })
-
 -- tabs
 set("n", "[t", "<cmd>tabprevious<CR>", { noremap = true, desc = "Previous tab" })
 set("n", "]t", "<cmd>tabnext<CR>", { noremap = true, desc = "Next tab" })
@@ -76,7 +74,7 @@ set("t", "<A-esc>", "<C-\\><C-n>") -- leave insert mode in terminal
 set("n", "<leader>u", "<cmd>Undotree<CR>", { desc = "Open undotree" })
 
 set("n", "<leader>cb", "<cmd>%bd|e#|bd#<CR>", { desc = "Close all buffers except current" })
-set("n", "<leader>ct", "<cmd>tabclose<CR>", { desc = "Close the current tab" })
+set("n", "X", "<cmd>tabclose<CR>", { desc = "Close the current tab" })
 
 vim.keymap.set({ "n", "x", "o" }, "<A-o>", function()
 	if vim.treesitter.get_parser(nil, nil, { error = false }) then
@@ -95,11 +93,6 @@ vim.keymap.set({ "n", "x", "o" }, "<A-i>", function()
 end, { desc = "Select child treesitter node or inner incremental lsp selections" })
 
 set("n", "<leader>o", "<cmd>only<CR>", { desc = "Run :only" })
-
-set("n", "<leader>jj", function()
-	vim.cmd("tab term lazyjira")
-	vim.cmd("startinsert")
-end, { desc = "Open lazyjira in new tab" })
 
 set("n", "<Esc>", function()
 	local mc_ns = vim.api.nvim_create_namespace("nvim.multicursor")
