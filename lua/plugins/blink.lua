@@ -28,6 +28,7 @@ return {
 
 			sources = {
 				default = { "lsp", "path", "snippets" },
+				providers = { lsp = { fallbacks = {} } },
 			},
 			cmdline = { enabled = false },
 
