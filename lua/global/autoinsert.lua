@@ -43,7 +43,8 @@ vim.keymap.set("i", "<enter>", function()
 		return "<enter>"
 	end
 
-	local filetype_insertion = last_word_of_line and filetype_insertions[last_word_of_line] or nil
+	local filetype_insertion = last_word_of_line and filetype_insertions and filetype_insertions[last_word_of_line]
+		or nil
 	if filetype_insertion then
 		return insert_block(filetype_insertion)
 	elseif pair_insertion then
